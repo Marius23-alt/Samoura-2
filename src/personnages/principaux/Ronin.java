@@ -9,7 +9,6 @@ public class Ronin extends Humain{
 		this.honneur = 1;
 	}
 	
-	//TODO Combien d'argent à donner au commerçant ? (pour l'instant tout)
 	public void donner(int n, Commercant c) {
 		c.gagnerArgent(n);
 		this.perdreArgent(n);
